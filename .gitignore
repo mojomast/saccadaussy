@@ -1,0 +1,12 @@
+# Rust build artifacts
+/target/
+
+# Local/editor files
+*.rs.bk
+*.swp
+.DS_Store
+.idea/
+.vscode/
+
+# Generated logs
+*.log
